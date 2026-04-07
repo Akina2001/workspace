@@ -1,0 +1,9 @@
+!!python/object:mvsanywhere.options.DataOptions
+dataset_path: /mnt_open/public_dataset2/TartanGround/
+tuple_info_file_location: data_splits/tartanground/
+dataset_scan_split_file: data_splits/tartanground/train_scans.txt
+dataset: tartanground
+mv_tuple_file_suffix: _eight_view_deepvmvs.txt
+num_images_in_tuple: 8
+frame_tuple_type: dense
+split: train

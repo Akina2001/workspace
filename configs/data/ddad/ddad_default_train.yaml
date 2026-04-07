@@ -1,0 +1,10 @@
+!!python/object:mvsanywhere.options.DataOptions
+dataset_path: /mnt_open/public_dataset2/DDAD/ddad
+tuple_info_file_location: data_splits/ddad/
+dataset_scan_split_file: data_splits/ddad/train_scan.txt
+dataset: ddad
+mv_tuple_file_suffix: _eight_view_deepvmvs.txt
+num_images_in_tuple: 8
+frame_tuple_type: dense_offline
+split: train
+train_maximum_pose_distance: 1.00
